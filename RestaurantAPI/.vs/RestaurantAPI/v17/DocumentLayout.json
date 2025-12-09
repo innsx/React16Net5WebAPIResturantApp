@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\models\\ordermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:models\\ordermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\controllers\\fooditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:controllers\\fooditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|d:\\repos\\react19net5webapirestaurantapp\\restaurantapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E47DBC45-7BC9-4D24-8A44-9F91F4DED963}|RestaurantAPI.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwGEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T19:00:27.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderMaster.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Models\\OrderMaster.cs",
+              "RelativeDocumentMoniker": "Models\\OrderMaster.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Models\\OrderMaster.cs",
+              "RelativeToolTip": "Models\\OrderMaster.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:44:24.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDetail.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:38:59.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T01:17:58.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodItemsController.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\FoodItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FoodItemsController.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\FoodItemsController.cs",
+              "RelativeToolTip": "Controllers\\FoodItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T00:38:59.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "D:\\Repos\\React19Net5WebAPIRestaurantApp\\RestaurantAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T00:37:01.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
